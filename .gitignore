@@ -1,0 +1,19 @@
+# Секретні ключі та змінні середовища
+.env
+.env.*
+
+# Віртуальні середовища Python
+venv/
+.venv/
+env/
+
+# Кеш Python та Jupyter Notebook
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Системні файли
+.DS_Store
+Thumbs.db
+.idea/
